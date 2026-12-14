@@ -1,0 +1,21 @@
+# Derleme çıktıları
+target/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code / Eclipse
+.vscode/
+.classpath
+.project
+.settings/
+
+# Uygulamanın çalışırken oluşturduğu yerel veritabanı (ilk açılışta otomatik oluşturulur)
+*.db
+*.db-journal
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
